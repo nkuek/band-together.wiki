@@ -10,7 +10,7 @@ Minimum Viable Product Feature List
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't use certain features without logging in (creating songs & likes)
 
 ## 3. Songs
 
