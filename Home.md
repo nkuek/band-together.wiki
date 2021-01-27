@@ -12,16 +12,22 @@ Minimum Viable Product Feature List
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating songs & likes)
 
-## 3. Songs
+## 3. SongPosts
 
-- Logged in users can create posts to discuss a specific song
-- Can link to external host to play song
+- Logged in users can create SongPosts to discuss a specific song
+- SongPosts will have:
+  - Title
+  - Album
+  - Artist
+  - Link to a specific song
+  - User Input
+  - "Notes" (comments)
 
 ## 4. Dashboard and Profile
 
 - Users have a public profile of their own posts (songs and "notes")
 
-## 5. Notes
+## 5. Notes (comments)
 
 - Logged in users can create "notes" (comments on specific songs)
 - Users can view a list "notes" on the homepage
