@@ -23,7 +23,7 @@ Welcome to the band-together wiki!
   - User Input
   - "Notes" (comments)
 
-## 4. Dashboard and Profile
+## 4. User Profile
 
 - Users have a public profile of their own posts (songs and "notes")
 
