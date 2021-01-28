@@ -1,6 +1,6 @@
 Welcome to the band-together wiki!
 
-Minimum Viable Product Feature List
+
 
 ## 1. Hosting on Heroku
 
