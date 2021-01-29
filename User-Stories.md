@@ -1,10 +1,17 @@
+README.MD
+
 ## Unauthorized User
 As an **unauthorized user**, I want to be able to view website content.
 
 ## Login/Signup
 
-As an **unauthorized user**, I want to **be able to login to the website via
+As an **unauthorized user**, I want to **be able to sign up to the website via
 a form**, so that I can **access my private information**.
+
+As an **authorized user**, I want to **be able to login to the website via
+a form**, so that I can **access my private information**.
+
+
 
 ### Questions
 
@@ -77,10 +84,8 @@ As an **authorized user**, I want to **be able to create SongPosts**, so that I 
 
 ### Questions
 1. As an authorized user what am I able to post in a SongPost?
-
 2. As an unauthorized user, how can I interact with a SongPost?
-2. As an authorized user, how can I interact with a SongPost?
-3. As a user, what happens when I click on a SongPost?
+3. As an authorized user, how can I interact with a SongPost?
 
 
 ### Acceptance Criteria
@@ -90,33 +95,35 @@ As an **authorized user**, I want to **be able to create SongPosts**, so that I 
    - **Then** I will be instructed to enter the Song Title, Album, Artist, Link to 
               Song, and Post message
 
-2. **Given** That I am an authorized user 
+2. **Given** That I am an unauthorized user 
+   - **When** Click on a SongPost
+   - **Then** I am able to view the content (post in its entirety)
+
+   - **When** Attempt to add a note (comment)
+   - **Then** I get redirected to the login page
+
+
+3. **Given** That I am an authorized user 
    - **When** Click on a SongPost
    - **Then** I am able to add Notes to the post
 
 
 
+** Thursday 1/28 ** 
+(Note: Also finished No. 2 on Song Post Acceptance )
 
-
-3. **When** I try to fill out the form with a password shorter than 6 characters
-   and press Enter or press the "Sign Up" button
-   - **Then** at the top of the form, I will see a red message
-     `Password must be at least 6 characters long.`
-3. **When** I try to fill out the form with a valid email, username, and
-   password and press Enter or press the "Sign Up" button
-   - **Then** I will be redirected to the homepage at the `/` route.
-4. **Given** that I am a user that just signed up
-   - **When** I refresh the homepage at the `/` route
-   - **Then** I will still be logged in
 
 ## Demo User
 
-As a **first-time user who just wants to demo Bluebird**, I want to **be able to
+As a demo user who just wants to demo Band Together, I want to be able to
 try out the site with a demo user login via a single button click on the login
-and signup form**, so that I can **access Bluebird without having to go through
+and signup form**, so that I can **access Band Together without having to go through
 the trouble of creating a new account**.
 
 ...Questions and Acceptance Criteria
+
+As an authorized user we can...
+As an unauthorized user can ...
 
 ## Logout
 
@@ -124,72 +131,107 @@ As a **logged-in user**, I want to **logout via a button on the navigation
 bar**, so that I can **hide my account information to the rest of the users
 on this device**.
 
-...Questions and Acceptance Criteria
 
-## See all the Chirps
 
-As a **logged-in user**, I want to **see all the chirps that users have made
-in Bluebird as a list on the homepage**, so that I can **see what are on other
-users' minds**.
+## See all the Notes
 
-...Questions and Acceptance Criteria
+As a **User**, I can see all SongPosts on the homepage, filtering by either 'Popular' or 'Most Recent'
 
-## Create a Chirp
+### Questions
 
-As a **logged-in user**, I want to **create a chirp via a form at the top of the
-homepage**, so that I can **tell others my current thoughts**.
+1. As an authorized user how can I view the most recent SongPosts?
+2. As an authorized user how can I view the SongPosts, organized by genre?
 
-...Questions and Acceptance Criteria
 
-## Edit a Chirp
+### Acceptance Criteria
 
-As a **logged-in user**, I want to **be able to edit my own chirp that I created
-and show others that I edited it**, so that I can **better convey my thoughts
-and let others know that my thoughts may have changed**.
+1. **Given** That I am an authorized user
+   - **When** I click the drop-down button to view 'Most Recent' SongPosts 
+   - **Then** the HomePage will refresh with the list of SongPosts ordered by 'Most Recent'
 
-As a **logged-in user**, I want to **see if chirps that other users made have
-been edited**, so that I can **see if there was a difference in their original
-chirp**.
+1. **Given** That I am an authorized user
+   - **When** I click the drop-down button to view 'Most Recent' SongPosts 
+   - **Then** the HomePage will refresh with the list of SongPosts ordered by 'Most Recent'
 
-...Questions and Acceptance Criteria
 
-## Delete a Chirp
 
-As a **logged-in user**, I want to **be able to delete my own chirp**, so that I
-can **retract my thoughts from the rest of the users so none of the users in
-Bluebird can see it anymore, including myself**.
 
-...Questions and Acceptance Criteria
+## Create a SongPost && Notes
 
-## Like a Chirp
+As a **logged-in user**, I want to **create a SongPost or Note via a form at the top of the homepage**, so that I can **tell others my current thoughts on Song**.
 
-As a **logged-in user**, I want to **be able to like a chirp**, so that I
-can **convey my appreciation for a chirp to all other users**.
+### Questions
+1. As an authorized user how can I create a SongPost?
+2. As an authorized user how can I create a Note?
 
-...Questions and Acceptance Criteria
+### Acceptance Criteria
+1. **Given** That I am an authorized user
+   - **When** I go to create a SongPost
+   - **Then** I will be redirected to the SongPost creation page
 
-## Unlike a Chirp
+2. **Given** That I am an authorized user
+   - **When** I go to create a Note on a SongPost
+   - **Then** the SongPost will append the Note, without refresh
 
-As a **logged-in user**, I want to **be able to unlike a chirp**, so that I
-can **retract my appreciation for a chirp to all the other users**.
 
-...Questions and Acceptance Criteria
+## Edit and Delete a SongPost && Notes
 
-## See number of likes for a Chirp
+As a **logged-in user**, I want to **be able to delete my own SongPosts and Notes**, so that I can **modify or retract my thoughts from the rest of the users so none of the users in Band Together can see the old SongPost or Note anymore, including myself**.
 
-As a **logged-in user**, I want to **be able to see the number of likes for a
-single chirp**, so that I can **see how many other users liked this chirp**.
+### Questions
+1. As an authorized user how can I interact with my SongPosts and Notes?
 
-...Questions and Acceptance Criteria
+### Acceptance Criteria
+1. **Given** That I am an authorized user
+   - **When** I go to edit my SongPosts and Notes
+   - **Then** I will be able to edit or delete a SongPost or Note
+   
+
+
 
 ## User Profile Page
 
-As a **logged-in user**, I want to **be able to see all the chirps that I
+As a **logged-in user**, I want to **be able to see all the SongPosts and Notes that I
 created**, so that I can **browse through all my thoughts I shared with the
-other users on Bluebird**.
+other users on Band Together**.
 
-As a **logged-in user**, I want to **be able to see all the chirps for a single
-user other than myself**, so that I can **browse through all the thoughts for
+As a **logged-in user**, I want to **be able to see all the SongPosts and Notes for a single user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
-...Questions and Acceptance Criteria
+
+### Questions
+1. As an authorized user what am I able to see on our profile page?
+2. As an unauthorized user what am I able to see on our profile page?
+
+### Acceptance Criteria
+1. **Given** That I am an authorized user
+   - **When** I go to click on a profile page
+   - **Then** I will be able to see SongPosts and Notes history 
+   
+2. **Given** That I am an unauthorized user
+   - **When** I go to click on a profile page
+   - **Then** I will be redirected to login page
+
+
+
+## Search
+
+As a **authorized user**, I want to **be able to search discussions and users**, so that I can **find relevant SongPosts or user profiles**.
+
+As a **unauthorized user**, I am not **able to search discussions and users**, so that I can **find relevant SongPosts or user profiles**, and instead I am redirected to the login page. 
+
+### Questions
+1. As an authorized user what/who am I able to search for?
+2. As an unauthorized user what/who am I able to search for?
+
+### Acceptance Criteria
+1. **Given** That I am an authorized user
+   - **When** I go to use the search bar
+   - **Then** I will be redirected to a results page with relevant Users and SongPosts 
+   
+2. **Given** That I am an unauthorized user
+   - **When** I go to use the search bar
+   - **Then** I will be redirected to the login page
+
+
+**End of 1.28.2021
