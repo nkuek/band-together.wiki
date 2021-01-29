@@ -16,7 +16,8 @@ Welcome to the band-together wiki!
 
 - Logged in users can create SongPosts to discuss a specific song
 - SongPosts will have:
-  - Title
+  - Post Title
+  - Song Title
   - Album
   - Artist
   - Link to a specific song
