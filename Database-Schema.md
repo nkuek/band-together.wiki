@@ -15,7 +15,6 @@ Schema for PostgresQL using Sequelize ORM
 - unique index on `email`
 - Sequelize `hasMany` `SongPosts` association
 - Sequelize `hasMany` `Notes` association
-<!-- - Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association -->
 
 ## `SongPosts`
 
@@ -36,7 +35,6 @@ Schema for PostgresQL using Sequelize ORM
 - index on `authorId`
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Notes` association
-- Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
 
 ## `Notes`
 
@@ -50,8 +48,7 @@ Schema for PostgresQL using Sequelize ORM
 | `updatedAt`       | datetime  | not null                       |
 
 - `userId` references `Users` table
-- `chirpId` references `Chirps` table
-- unique index on `[chirpId, userId]`
+- `songPostId` references `SongPosts` table
+- unique index on `[songPostId, userId]`
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Chirps` association
-
+- Sequelize `belongsTo` `SongPosts` association
