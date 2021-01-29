@@ -23,8 +23,9 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer   | not null, primary key          |
 | `songPostTitle`       | string   | not null                       |
 | `songTitle`           | string    | not null                      |
-| `album`               | string    | not null                      |
-| `artist`              | string    | not null                      |
+| `artist`               | string    | not null                      |
+| `album`              | string    | not null                      |
+| `genre`             | string |    not null                    |
 | `songLink`            | string    |
 | `userInput`          | text    |                        |
 | `userId`           | integer   | not null, indexed, foreign key |
