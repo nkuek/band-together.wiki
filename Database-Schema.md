@@ -27,12 +27,12 @@ Schema for PostgresQL using Sequelize ORM
 | `album`              | string    | not null                      |
 | `genre`             | string |    not null                    |
 | `songLink`            | string    |
-| `userInput`          | text    |                        |
+| `body`          | text    |                        |
 | `userId`           | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `authorId` references `Users` table
+- `userId` references `Users` table
 - index on `authorId`
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Notes` association
@@ -44,7 +44,7 @@ Schema for PostgresQL using Sequelize ORM
 | `id`              | integer   | not null, primary key          |
 | `userId`          | integer   | not null, indexed, foreign key |
 | `songPostId`      | integer   | not null, indexed, foreign key |
-| `userInput`       | string    | not null                       |
+| `body`       | string    | not null                       |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
