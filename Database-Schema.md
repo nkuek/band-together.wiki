@@ -21,7 +21,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `songPostTitle`       | string   | not null                       |
+| `postTitle`       | string   | not null                       |
 | `songTitle`           | string    | not null                      |
 | `artist`               | string    | not null                      |
 | `album`              | string    | not null                      |
