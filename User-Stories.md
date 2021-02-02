@@ -18,7 +18,7 @@ a form**, so that I can **access my private information**.
 - Will the user enter a username or an email address to login?
   - User will login via username and password
 - What routes should we use for login?
-  - User will login via `/login` route
+  - User will login via `/users/login` route
 - Where should the user be redirected after login?
   - User will be redirected to the `/` homepage
 - What happens if the user doesn't exist yet?
