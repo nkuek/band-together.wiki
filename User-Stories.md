@@ -22,9 +22,9 @@ a form**, so that I can **access my private information**.
 - Where should the user be redirected after login?
   - User will be redirected to the `/` homepage
 - What happens if the user doesn't exist yet?
-  - Display the message ```Invalid Login :( please try again.```
+  - Display the message ```Username password combination not valid.```
 - What happens if the user enters the wrong password?
-  - Display the message ```Invalid Login :( please try again.```
+  - Display the message ```Username password combination not valid.```
 - Should logging in use session-based or use token-based authentication?
   - We will use session-based auth for now
 - Will we confirm their password during signup?
@@ -36,7 +36,7 @@ a form**, so that I can **access my private information**.
 - What happens if the username already exists?
   - The user will be shown an error message instructing them that that username is already taken
 - What happens if the user with the username or email already exists?
-  - An error will instruct the user that the email
+  - An error will instruct the user that the email has already been taken
 
 - What happens if the user enters the wrong password confirmation?
   - An error will instruct them that the passwords did not match
