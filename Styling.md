@@ -1,5 +1,5 @@
 Styling css
-
+```css
 body {
   padding: 50px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
@@ -227,3 +227,4 @@ a {
   background-color: #45A29E;
   cursor: pointer;
 }
+```
