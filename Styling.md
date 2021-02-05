@@ -4,10 +4,24 @@ body {
   padding: 50px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
   background-color: #1F2833;
+  overflow-x: hidden;
+}
+
+/* SCROLL BAR CAUSE WHY NOT */
+body::-webkit-scrollbar {
+  width: 0.25rem;
+}
+
+body::-webkit-scrollbar-track {
+  background: #1e1e24;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #66FCF1;
 }
 
 a {
-  color: #00B7FF;
+  text-decoration: none;
 }
 
 * {
@@ -31,53 +45,75 @@ h1 {
 
 /* Navbar style setup */
 .navbar {
-  padding: 30px 0 30px 0;
+  padding: 20px 0 20px 0;
   background-color: #0B0C10;
+  border-bottom: #C5C6C7 solid 1px;
+  border-top: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   color: #C5C6C7;
 }
 .navbar-home {
   padding: 20px;
+  font-size: 20px;
+}
+.navbar-home:hover {
+  background-color: #3b3f4d;
 }
 .login-logout {
   position: absolute;
-  top: 0;
+  top: 0px;
   right: 0;
-  padding: 20px;
-}
-.navbar-items {
-  list-style: none;
-  float: right;
-  display: inline;
-  padding-right: 20px; ;
-}
-.navbar-home, .nav-link, .user-login, .user-register, .user-profile {
-  text-decoration: none;
-}
-.navbar-home:hover, .nav-link:hover, .user-login:hover, .user-register:hover, .user-profile:hover {
-  color: #45A29E;
-}
-.user-profile {
-position: relative;
-right: 60px;
+  padding-right: 20px;
+  padding-top: 10px;
 }
 .logout-button {
   position: relative;
+  bottom: 10px;
+  left: 5px;
   color: #C5C6C7;
   background-color: #3b3f4d;
   border-radius: 4px;
   font-size: 15px;
   border: none;
 }
+.logout-form {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.user-register {
+  padding-right: 10px;
+
+}
+.navbar-elements {
+  position: relative;
+  right: 20px;
+  bottom: 5px;
+  list-style: none;
+  float: right;
+}
+.nav-link {
+  padding: 5px;
+  height: 25px;
+  width: 140px;
+}
+.nav-link:hover {
+  background-color: #3b3f4d9d;
+}
+.navbar-home, .nav-link, .user-login, .user-register, .user-profile {
+  text-decoration: none;
+}
+.navbar-home:hover, .nav-link:hover, .user-login:hover, .user-register:hover, .user-profile:hover {
+  color: #66FCF1;
+}
+.user-profile {
+position: relative;
+right: 60px;
+}
 .logout-button:hover {
   background-color: #66FCF1;
   cursor: pointer;
   color: black;
-}
-.logout-form {
-  position: absolute;
-  top: 0;
-  right: 0;
-  padding: 20px;
 }
 
 /* Home page styling */
@@ -87,12 +123,24 @@ right: 60px;
   font-size: 30px;
   margin-top: 20px;
 }
+.upvote {
+  float: right;
+  position: relative;
+  right: 30px;
+  top: 15px;
+  border: solid 1px #C5C6C7;
+  padding: 10px;
+}
+.upvote:hover {
+  background-color: #27282e;
+  cursor: pointer;
+}
 .home-posts {
   background-color: #0B0C10;
-  color: #C5C6C7;
+  border: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   text-align: left;
-  padding: 20px;
-  margin: 10px auto 10px auto;
+  margin: 20px auto 20px auto;
   width: 600px;
 }
 .home-posts:hover {
@@ -101,17 +149,22 @@ right: 60px;
 .home-posts h2 {
   color: #66FCF1;
   font-size: 24px;
+  height: 100px;
+  padding: 20px;
 }
-.home-posts p {
+.home-posts h2 p {
   font-size: 12px;
+  color: #C5C6C7;
 }
-a {
+.home-links {
   text-decoration: none;
 }
 
 /* Login Styling */
 .login-form {
   background-color: #0B0C10;
+  border: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   color:  #C5C6C7;
   text-align: center;
   margin: 30px auto 30px auto;
@@ -123,6 +176,8 @@ a {
 /* Register styling */
 .register-form {
   background-color: #0B0C10;
+  border: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   color:  #C5C6C7;
   text-align: center;
   margin: 30px auto 30px auto;
@@ -186,22 +241,51 @@ a {
 /* Songpost Styling */
 .songpost-post {
   background-color: #0B0C10;
+  border: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   color: #DFF0F0;
   width: 800px;
   margin: 30px auto 30px auto;
+  padding-bottom: 20px;
 }
 .all-posts {
+  padding: 10px;
+}
+.songpost-post p {
   padding: 10px;
 }
 .all-posts:hover {
   color: #818699;
 }
-/* Delete and edit buttons */
-.delete-post {
+.link-to-song {
+  text-decoration: underline;
+  font-weight: bold;
+}
+.link-to-song:hover {
+  color: #45A29E;
+}
+.songpost-body {
+  margin-top: 20px;
+  border-top: solid 1px;
+  padding-top: 20px;
+}
+.moving-the-name {
   float: right;
   position: relative;
-  bottom: 48px;
-  right: 6px;
+  left: 10px;
+  top: 10px;
+}
+.user-link {
+  font-size: 13px;
+}
+/* Delete and edit buttons */
+.delete-post {
+  /* float: right; */
+  display: inline;
+  position: relative;
+  bottom: 30px;
+  left: 670px;
+  width: 110px;
   border: none white 1px;
   background-color: #3b3f4d;
   color: #DFF0F0;
@@ -214,10 +298,11 @@ a {
  cursor: pointer;
 }
 .edit-post {
-  float: right;
+  display: inline;
   position: relative;
-  bottom: 48px;
-  right: 2px;
+  bottom: 30px;
+  left: 450px;
+  width: 90px;
   border: none white 1px;
   background-color: #3b3f4d;
   color: #DFF0F0;
@@ -232,7 +317,7 @@ a {
 /* Users songpost section */
 .entire-post {
   background-color: #14161a ;
-  margin: 10px 10px 10px 10px;
+  margin: 0px 10px 10px 10px;
   text-align: left;
   padding: 20px;
 }
@@ -254,6 +339,7 @@ a {
   border-radius: 10px 10px;
   background-color: #DFF0F0;
   margin-top: 8px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
 }
 /* Submit and cancel button for post comment */
 .songpost-note-submit {
@@ -287,6 +373,8 @@ a {
 /* Comments Shown */
 .songpost-note-show {
   background-color: #0B0C10;
+  border: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   color: #DFF0F0;
   padding: 20px;
   margin: 0px auto 0px auto;
@@ -297,16 +385,24 @@ a {
   margin-bottom: 10px;
 }
 .notes-container {
-  background-color: #14161a;
+  /* background-color: #14161a; */
+  text-align: center;
+}
+.notes-form label {
+  font-size: 20px;
 }
 .notes-posted {
   padding-top: 10px;
   padding-bottom: 10px;
+  text-align: left;
+  overflow-wrap: break-word;
 }
 
 /* Songpost create form */
 .songpost-create-form {
   background-color: #0B0C10;
+  border: #C5C6C7 solid 1px;
+  box-shadow: 5px 10px 8px #14161a;
   color:  #C5C6C7;
   text-align: center;
   margin: 30px auto 30px auto;
@@ -326,5 +422,160 @@ a {
 .create-buttons {
   padding: 10px;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* THE 3 DOTS */
+.dot-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-right: -50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.more-menu {
+  width: 100px;
+}
+
+/* More Button / Dropdown Menu */
+
+.more-btn,
+.more-menu-btn {
+  background: none;
+  border: 0 none;
+  line-height: normal;
+  overflow: visible;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  width: 100%;
+  text-align: left;
+  outline: none;
+  cursor: pointer;
+}
+
+.more-dot {
+  background-color: #aab8c2;
+  margin: 0 auto;
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 1px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.more-menu {
+  position: absolute;
+  top: 100%;
+  z-index: 900;
+  float: left;
+  padding: 10px 0;
+  margin-top: 9px;
+  background-color: #fff;
+  border: 1px solid #ccd8e0;
+  border-radius: 4px;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.25);
+  opacity: 0;
+  transform: translate(0, 15px) scale(.95);
+  transition: transform 0.1s ease-out, opacity 0.1s ease-out;
+  pointer-events: none;
+}
+
+.more-menu-caret {
+  /* position: absolute;
+  top: -10px;
+  left: 12px;
+  width: 18px;
+  height: 10px;
+  float: left; */
+  overflow: hidden;
+}
+
+.more-menu-outer,
+.more-menu-inner {
+  position: absolute;
+  display: inline-block;
+  margin-left: -1px;
+  font-size: 0;
+  line-height: 1;
+}
+
+.more-menu-outer {
+  border-bottom: 10px solid #c1d0da;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  height: auto;
+  left: 0;
+  top: 0;
+  width: auto;
+}
+
+.more-menu-inner {
+  top: 1px;
+  left: 1px;
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  border-bottom: 9px solid #fff;
+}
+
+.more-menu-items {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
+
+.more-menu-item {
+  display: block;
+}
+
+.more-menu-btn {
+  min-width: 100%;
+  color: #66757f;
+  cursor: pointer;
+  display: block;
+  font-size: 13px;
+  line-height: 18px;
+  padding: 5px 20px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.more-menu-item:hover {
+  background-color: #489fe5;
+}
+
+.more-menu-item:hover .more-menu-btn {
+  color: #fff;
+}
+
+.more-btn:hover .more-dot,
+.show-more-menu .more-dot {
+  background-color: #516471;
+}
+
+.show-more-menu .more-menu {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+  pointer-events: auto;
+}
+
 
 ```
