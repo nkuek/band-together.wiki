@@ -7,6 +7,111 @@ body {
   overflow-x: hidden;
 }
 
+/* Media query for small screens */
+@media only screen and (max-width: 600px) {
+  .home-posts {
+    width: 85%;
+  }
+  .navbar-home {
+    font-size: 15px;
+  }
+  .user-profile {
+    font-size: 12px;
+    /* padding-left: 20px; */
+    position: relative;
+    right: 50px;
+  }
+  .logout-button {
+    font-size: 12px;
+    padding: 3px;
+    position: relative;
+    bottom: 10px;
+    left: -2px;
+  }
+  .nav-link {
+    font-size: 12px;
+  }
+  .user-login {
+    font-size: 12px;
+  }
+  .user-register {
+    font-size: 12px;
+  }
+  .songpost-post {
+    width: 90%;
+  }
+  .songpost-note-show {
+    width: 90%;
+  }
+  .search-container {
+    position: absolute;
+    top: 10px;
+    left: 9.5rem;
+  }
+  .search-container input[type=text] {
+    padding: 4px;
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .search-button {
+    padding: 4px 6px;
+    margin-top: 8px;
+    margin-right: 16px;
+    font-size: 12px;
+  }
+  .to-big {
+    width: 11px;
+  }
+}
+/* Large screens */
+@media only screen and (min-width: 600px) {
+  .home-posts {
+    /* width: 50%; */
+    max-width: 600px;
+  }
+  .logout-button {
+    font-size: 15px;
+    padding: 5px;
+    position: relative;
+    bottom: 13px;
+    left: 3px;
+  }
+  .user-profile {
+    position: relative;
+    right: 60px;
+    top: 2px;
+  }
+  .navbar-home {
+    font-size: 20px;
+  }
+  .songpost-post {
+    max-width: 800px;
+  }
+  .songpost-note-show {
+    max-width: 800px;
+  }
+  .search-container {
+    position: absolute;
+    top: 10px;
+    left: 12rem;
+  }
+  .search-container input[type=text] {
+    padding: 6px;
+    margin-top: 8px;
+    font-size: 15px;
+  }
+  .search-button {
+    padding: 6px 10px;
+    margin-top: 8px;
+    margin-right: 16px;
+    font-size: 15px;
+  }
+  .to-big {
+    width: 12px;
+  }
+}
+
+
 /* SCROLL BAR CAUSE WHY NOT */
 body::-webkit-scrollbar {
   width: 0.25rem;
@@ -54,7 +159,7 @@ h1 {
 }
 .navbar-home {
   padding: 20px;
-  font-size: 20px;
+  /* font-size: 20px; */
 }
 .navbar-home:hover {
   background-color: #3b3f4d;
@@ -67,13 +172,14 @@ h1 {
   padding-top: 10px;
 }
 .logout-button {
-  position: relative;
-  bottom: 10px;
-  left: 5px;
+  /* position: relative;
+  bottom: 13px;
+  left: 3px; */
   color: #C5C6C7;
+  /* padding: 5px; */
   background-color: #3b3f4d;
   border-radius: 4px;
-  font-size: 15px;
+  /* font-size: 15px; */
   border: none;
 }
 .logout-form {
@@ -106,14 +212,31 @@ h1 {
 .navbar-home:hover, .nav-link:hover, .user-login:hover, .user-register:hover, .user-profile:hover {
   color: #66FCF1;
 }
-.user-profile {
+/* .user-profile {
 position: relative;
 right: 60px;
-}
+} */
 .logout-button:hover {
   background-color: #66FCF1;
   cursor: pointer;
   color: black;
+}
+/* SEARCH BAR */
+.search-container input[type=text] {
+  border: none;
+  background-color: #C5C6C7;
+  border-radius: 5px 0 0 5px;
+}
+.search-button {
+  background-color:#ffffff;
+  /* color: #C5C6C7; */
+  border: none;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+}
+.search-button:hover {
+  background-color: #66FCF1;
+  /* color: black; */
 }
 
 /* Home page styling */
@@ -121,7 +244,7 @@ right: 60px;
   text-align: center;
   color: #C5C6C7;
   font-size: 30px;
-  margin-top: 20px;
+  margin: 30px 0 30px 0;
 }
 .upvote {
   float: right;
@@ -130,6 +253,7 @@ right: 60px;
   top: 15px;
   border: solid 1px #C5C6C7;
   padding: 10px;
+  color: white;
 }
 .upvote:hover {
   background-color: #27282e;
@@ -141,7 +265,7 @@ right: 60px;
   box-shadow: 5px 10px 8px #14161a;
   text-align: left;
   margin: 20px auto 20px auto;
-  width: 600px;
+  /* width: 75%; */
 }
 .home-posts:hover {
   background-color: #3b3f4d;
@@ -154,6 +278,9 @@ right: 60px;
 }
 .home-posts h2 p {
   font-size: 12px;
+  /* color: #C5C6C7; */
+}
+#song-info {
   color: #C5C6C7;
 }
 .home-links {
@@ -244,16 +371,16 @@ right: 60px;
   border: #C5C6C7 solid 1px;
   box-shadow: 5px 10px 8px #14161a;
   color: #DFF0F0;
-  width: 800px;
+  /* width: 800px; */
   margin: 30px auto 30px auto;
   padding-bottom: 20px;
 }
 .all-posts {
-  padding: 10px;
+  padding: 20px;
 }
-.songpost-post p {
+/* .songpost-post p {
   padding: 10px;
-}
+} */
 .all-posts:hover {
   color: #818699;
 }
@@ -279,17 +406,19 @@ right: 60px;
   font-size: 13px;
 }
 /* Delete and edit buttons */
-.delete-post {
-  /* float: right; */
-  display: inline;
+.edit-and-delete-for-songpost {
+  float: right;
   position: relative;
-  bottom: 30px;
-  left: 670px;
+  bottom: 34px;
+  right: 6px;
+}
+.delete-post {
+  display: inline;
   width: 110px;
   border: none white 1px;
   background-color: #3b3f4d;
   color: #DFF0F0;
-  padding: 10px;
+  padding: 7px;
   border-radius: 5px 5px;
   margin: 0 10px 0 10px;
 }
@@ -299,16 +428,12 @@ right: 60px;
 }
 .edit-post {
   display: inline;
-  position: relative;
-  bottom: 30px;
-  left: 450px;
   width: 90px;
   border: none white 1px;
   background-color: #3b3f4d;
   color: #DFF0F0;
-  padding: 10px;
+  padding: 7px;
   border-radius: 5px 5px;
-  margin: 0 10px 0 10px;
 }
 .edit-post:hover {
   background-color: #45A29E;
@@ -378,14 +503,16 @@ right: 60px;
   color: #DFF0F0;
   padding: 20px;
   margin: 0px auto 0px auto;
-  width: 800px;
+  /* width: 800px; */
 }
 #comments {
   color: #66FCF1;
   margin-bottom: 10px;
 }
 .notes-container {
-  /* background-color: #14161a; */
+  margin-bottom: 10px;
+}
+.notes-form {
   text-align: center;
 }
 .notes-form label {
@@ -418,164 +545,69 @@ right: 60px;
   border-radius: 10px 10px;
   background-color: #DFF0F0;
   margin-top: 8px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
 }
 .create-buttons {
   padding: 10px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* THE 3 DOTS */
-.dot-container {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  margin-right: -50%;
-  transform: translate(-50%, -50%);
+/* PROFILE PAGE */
+.profile-heading {
   text-align: center;
+  color: #C5C6C7;
+  margin: 30px auto 30px auto;
 }
-
-.more-menu {
-  width: 100px;
-}
-
-/* More Button / Dropdown Menu */
-
-.more-btn,
-.more-menu-btn {
-  background: none;
-  border: 0 none;
-  line-height: normal;
-  overflow: visible;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  width: 100%;
-  text-align: left;
-  outline: none;
-  cursor: pointer;
-}
-
-.more-dot {
-  background-color: #aab8c2;
-  margin: 0 auto;
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin-right: 1px;
-  border-radius: 50%;
-  transition: background-color 0.3s;
-}
-
-.more-menu {
-  position: absolute;
-  top: 100%;
-  z-index: 900;
-  float: left;
-  padding: 10px 0;
-  margin-top: 9px;
-  background-color: #fff;
-  border: 1px solid #ccd8e0;
-  border-radius: 4px;
-  box-shadow: 1px 1px 3px rgba(0,0,0,0.25);
-  opacity: 0;
-  transform: translate(0, 15px) scale(.95);
-  transition: transform 0.1s ease-out, opacity 0.1s ease-out;
-  pointer-events: none;
-}
-
-.more-menu-caret {
-  /* position: absolute;
-  top: -10px;
-  left: 12px;
-  width: 18px;
-  height: 10px;
-  float: left; */
-  overflow: hidden;
-}
-
-.more-menu-outer,
-.more-menu-inner {
-  position: absolute;
-  display: inline-block;
-  margin-left: -1px;
-  font-size: 0;
-  line-height: 1;
-}
-
-.more-menu-outer {
-  border-bottom: 10px solid #c1d0da;
-  border-left: 10px solid transparent;
-  border-right: 10px solid transparent;
-  height: auto;
-  left: 0;
-  top: 0;
-  width: auto;
-}
-
-.more-menu-inner {
-  top: 1px;
-  left: 1px;
-  border-left: 9px solid transparent;
-  border-right: 9px solid transparent;
-  border-bottom: 9px solid #fff;
-}
-
-.more-menu-items {
-  margin: 0;
-  list-style: none;
-  padding: 0;
-}
-
-.more-menu-item {
-  display: block;
-}
-
-.more-menu-btn {
-  min-width: 100%;
-  color: #66757f;
-  cursor: pointer;
-  display: block;
-  font-size: 13px;
-  line-height: 18px;
-  padding: 5px 20px;
+.create-at {
+  float: right;
   position: relative;
-  white-space: nowrap;
+  bottom: 15px;
+  left: 15px;
+  color: rgb(114, 114, 114);
 }
 
-.more-menu-item:hover {
-  background-color: #489fe5;
+.profile-separator {
+  width: 500px;
+
 }
 
-.more-menu-item:hover .more-menu-btn {
-  color: #fff;
+/* EDIT AND DELETE FOR THE NOTES POSTED BY OTHER USERS */
+.note-edit {
+  position: relative;
+  top: 2px;
+  border: none white 1px;
+  background-color: #3b3f4d;
+  color: #DFF0F0;
+  padding: 2px;
+  border-radius: 5px 5px;
+  margin: 0 6px 0 6px;
+  /* margin-top: 10px; */
+}
+.note-delete {
+  position: relative;
+  top: 2px;
+  border: none white 1px;
+  background-color: #3b3f4d;
+  color: #DFF0F0;
+  padding: 2px;
+  border-radius: 5px 5px;
+  margin: 0 6px 0 6px;
+}
+.note-edit:hover {
+  background-color: #45A29E;
+}
+.note-delete:hover {
+  background-color: #45A29E;
 }
 
-.more-btn:hover .more-dot,
-.show-more-menu .more-dot {
-  background-color: #516471;
+/* ERROR HANDLING */
+.alert p{
+  text-align: center;
+  border-bottom: 1px solid #DFF0F0;
 }
-
-.show-more-menu .more-menu {
-  opacity: 1;
-  transform: translate(0, 0) scale(1);
-  pointer-events: auto;
+.alert li {
+  color: red;
+  list-style: none;
+  padding: 5px;
 }
-
 
 ```
